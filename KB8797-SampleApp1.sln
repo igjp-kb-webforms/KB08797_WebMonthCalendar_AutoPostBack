@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.32014.148
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KB8797-SampleApp1", "KB8797-SampleApp1\KB8797-SampleApp1.csproj", "{D6F400FE-B300-43F8-AC0C-F8A559EAADD5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D6F400FE-B300-43F8-AC0C-F8A559EAADD5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D6F400FE-B300-43F8-AC0C-F8A559EAADD5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D6F400FE-B300-43F8-AC0C-F8A559EAADD5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D6F400FE-B300-43F8-AC0C-F8A559EAADD5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DC589464-0298-4476-B5EC-47E39A1C9D38}
+	EndGlobalSection
+EndGlobal
